@@ -20,7 +20,7 @@ const PROGRAMMING = [
   { title: 'Tast Manager Nexus', text: 'Task Manager for Nexus platform', image: 'images/programming/NexusTaskManager/Overviev.png',
     description: 'A custom Windows task management and system monitoring application built to provide deeper insight into system performance and running processes.\nDeveloped using C#, .NET 10 and WPF, NEXUS combines real-time resource monitoring, process identification and performance history in a modern desktop interface.\nThe project focuses on making system information more accessible while exploring advanced approaches to process management and resource monitoring.\n<strong>Technologies:</strong> C#, .NET 10, WPF, XAML\n<strong>Category:</strong> Desktop Application / System Monitoring\n<strong>Status:</strong> In Development',
     images: [
-      'images/programming/NexusTaskManager/processes.png', 
+      'images/programming/NexusTaskManager/Processes.png', 
       'images/programming/NexusTaskManager/Performance.png', 
       'images/programming/NexusTaskManager/History.png'
     ], links: ['https://github.com/deffggf/NEXUS-Task-Manager'] },
