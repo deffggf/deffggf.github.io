@@ -23,7 +23,12 @@ const PROGRAMMING = [
       'images/Programming/NexusTaskManager/Processes.png', 
       'images/Programming/NexusTaskManager/Performance.png', 
       'images/Programming/NexusTaskManager/History.png'
-    ], links: ['https://github.com/deffggf/NEXUS-Task-Manager'] },
+    ], links: [
+      {
+    label: 'GitHub',
+    url: 'https://github.com/deffggf/NEXUS-Task-Manager'
+      }
+    ] },
   { title: 'Project two', text: 'Project two description', image: '',
     description: 'Write a longer description of the project here.', images: [], links: [] },
   { title: 'Project three', text: 'Short description of the project.', image: '',
