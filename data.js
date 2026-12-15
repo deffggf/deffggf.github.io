@@ -17,7 +17,7 @@ const ABOUT = {
 //    { label: 'Discord bot',  url: 'https://discord.com/oauth2/authorize?client_id=...' },
 //    { label: 'GitHub',       url: 'https://github.com/deffggf/repo' }
 const PROGRAMMING = [
-  { title: 'Tast Manager Nexus', text: 'Task Manager for Nexus platform', image: 'images/Programming/NexusTaskManager/Overviev.png',
+  { title: 'Task Manager Nexus', text: 'Task Manager for Nexus platform', image: 'images/Programming/NexusTaskManager/Overview.png',
     description: 'A custom Windows task management and system monitoring application built to provide deeper insight into system performance and running processes.\nDeveloped using C#, .NET 10 and WPF, NEXUS combines real-time resource monitoring, process identification and performance history in a modern desktop interface.\nThe project focuses on making system information more accessible while exploring advanced approaches to process management and resource monitoring.\n<strong>Technologies:</strong> C#, .NET 10, WPF, XAML\n<strong>Category:</strong> Desktop Application / System Monitoring\n<strong>Status:</strong> In Development',
     images: [
       'images/Programming/NexusTaskManager/Processes.png', 
